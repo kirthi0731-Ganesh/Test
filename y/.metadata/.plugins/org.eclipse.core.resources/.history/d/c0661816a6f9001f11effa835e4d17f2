@@ -1,0 +1,7 @@
+Feature: Login page
+
+  Scenario: The user login
+    Given The user launch the login page URL
+    And The user validate the login page
+    When The user enter username and password
+    And The user click on the login button

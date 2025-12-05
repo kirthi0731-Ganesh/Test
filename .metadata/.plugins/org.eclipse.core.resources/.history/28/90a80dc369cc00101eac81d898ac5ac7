@@ -1,0 +1,80 @@
+package org.tsng;
+
+import java.util.Date;
+
+import org.junit.AfterClass;
+import org.openqa.selenium.By;
+import org.pom.RegisterPojo;
+import org.sample.BaseClass;
+import org.testng.annotations.AfterMethod;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.Optional;
+import org.testng.annotations.Parameters;
+import org.testng.annotations.Test;
+
+import com.beust.jcommander.Parameter;
+
+public class Testng extends BaseClass{
+	
+	private static final String password2 = null;
+
+	@BeforeMethod
+	private void Excecutedalltestcesesbefore() {
+		Date d=new Date();
+		System.out.println(d);
+
+	}
+	
+	@BeforeClass
+	private  void Excecutingbeforeandaftereachtestcase() {
+		browserLaunch();
+		maxBrowser();
+
+	}
+	@org.testng.annotations.AfterClass
+	private static void Excecutingbeforeandbefore() {
+		browserClose();
+	}	
+	
+	 @AfterMethod
+		private void Excecutedalltestcesesafter() {
+			Date d=new Date();
+			System.out.println(d);
+			
+		}
+
+	
+    @Parameters ({"username", "password"})
+	@Test
+	 public void tc101(@Optional("kirthi31@gmail.com")String a,@Optional("imkirthigk@gmail.com")String b) {
+		loadURL("https://adactinhotelapp.com/");
+		System.out.println("testcase 2");
+		driver.findElement(By.id("username")).sendKeys("kirthika");
+		driver.findElement(By.id("password")).sendKeys("12232");
+		driver.findElement(By.name("login")).click();
+
+	}
+	@Test
+	private void tc102() {
+		loadURL("https://adactinhotelapp.com/");
+		System.out.println("testcase 3");
+		 RegisterPojo r = new RegisterPojo();
+		 passkey(r.getUsername(), "ganeshchethra");
+		 passkey(r.getPassword(), "5555");
+		 btnclick(r.getLoginbtn());
+
+	}
+	
+	@Test
+	private void tc103() {
+		loadURL("https://adactinhotelapp.com/");
+		System.out.println("testcase 4");
+		//getCellValueInExcel();
+		driver.findElement(By.id("username")).sendKeys("ika");
+		driver.findElement(By.id("password")).sendKeys("122");
+		
+	
+		
+	}
+}

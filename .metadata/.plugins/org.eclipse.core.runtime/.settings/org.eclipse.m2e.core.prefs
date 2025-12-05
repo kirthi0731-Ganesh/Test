@@ -1,0 +1,5 @@
+eclipse.m2.defaultRuntime=MAVEN
+eclipse.m2.runtimes=MAVEN
+eclipse.m2.runtimesNodes/MAVEN/location=C\:\\Program Files\\apache-maven-3.8.8
+eclipse.m2.runtimesNodes/MAVEN/type=EXTERNAL
+eclipse.preferences.version=1

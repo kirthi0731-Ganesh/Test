@@ -1,0 +1,21 @@
+@tag
+Feature: LoginPage
+
+  @Login @Sanity @Testcase1
+  Scenario: user login
+    Given Launch the login page
+    And The user validate the login title
+    When The user enter user name nad password
+    And The user clik on login button
+    Then The user validate the welcome message
+
+  @tag2
+  Scenario Outline: Title of your scenario outline
+    Given I want to write a step with <name>
+    When I check for the <value> in step
+    Then I verify the <status> in step
+
+    Examples: 
+      | name  | value | status  |
+      | name1 |     5 | success |
+      | name2 |     7 | Fail    |
